@@ -1,0 +1,13 @@
+Datatype:
+
+String - ye sare words ya letters ya sentence hai in double/single quotes
+Integer - ye sare whole numbers hote hai
+Float - ye sare decimal numbers hote hai
+Boolean - sirf true or false mai baat hota hai
+Date - normal date dd/mm/yyyy or different format
+
+Objects:(Colletion of datatypes hota hai/do theen dt milakar 1 obj banta hai)
+
+List -
+Dictionary -
+Set/Tuple -
